@@ -1,0 +1,77 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #fff;
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: auto;
+}
+
+/* CABEÇALHO*/
+header{
+    padding: 15px 4%;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    /*justify-content: space-between;*/
+    gap: 60px;
+}
+
+header a{
+    color: #092688;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+    font-weight: bold;
+}
+
+header a:hover{
+    color: rgb(22, 35, 110);
+    transform: scale(1.08);
+}
+
+header nav ul{
+    list-style-type: none;
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+header .btn-contato button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #092688;
+    color: white;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+ header .btn-contato button:hover{
+    box-shadow: 0px 0px 8px #092688;
+ }
+
+header nav.menu-desktop {
+    margin-right: auto;
+}
+
+/*LOGO*/
+.log img {
+    max-width: 150px;   
+    height: auto;       
+    display: block;     
+}
